@@ -2,11 +2,11 @@
 
 ## Map data
 
-Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, available under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/). `data/bengaluru.json` is a derived database and is shared under the same licence. It was built from extracts in [saitec/bangalore-starter-kit](https://github.com/saitec/bangalore-starter-kit) and [nehalgajraj/bangaloreTraffic](https://github.com/nehalgajraj/bangaloreTraffic).
+Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, available under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The map data inside `index.html` is a derived database and is shared under the same licence. It was built from extracts in [saitec/bangalore-starter-kit](https://github.com/saitec/bangalore-starter-kit) and [nehalgajraj/bangaloreTraffic](https://github.com/nehalgajraj/bangaloreTraffic).
 
 ## Software
 
-- [MapLibre GL JS](https://maplibre.org) 5.24.2, BSD 3-Clause. See `vendor/maplibre-gl.LICENSE.txt`.
+- [MapLibre GL JS](https://maplibre.org) 5.24.2, BSD 3-Clause ([licence](https://github.com/maplibre/maplibre-gl-js/blob/main/LICENSE.txt)).
 - [React](https://react.dev) 18, MIT.
 
 ## Icons and type
